@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01_sync_client", "01_sync_client\01_sync_client.csproj", "{1B409FA1-F48B-4337-BF1F-7DE95D615482}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01_sync_server", "01_sync_server\01_sync_server.csproj", "{91EBAE24-8870-450F-838F-DC5D07893E51}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B409FA1-F48B-4337-BF1F-7DE95D615482}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B409FA1-F48B-4337-BF1F-7DE95D615482}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B409FA1-F48B-4337-BF1F-7DE95D615482}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B409FA1-F48B-4337-BF1F-7DE95D615482}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91EBAE24-8870-450F-838F-DC5D07893E51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91EBAE24-8870-450F-838F-DC5D07893E51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91EBAE24-8870-450F-838F-DC5D07893E51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91EBAE24-8870-450F-838F-DC5D07893E51}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DCA55860-34F2-4059-854B-0C2B20E53EAC}
+	EndGlobalSection
+EndGlobal
